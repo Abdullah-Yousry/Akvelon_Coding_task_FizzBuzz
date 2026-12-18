@@ -1,0 +1,16 @@
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.exe
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.deps.json
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.runtimeconfig.json
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.runtimeconfig.dev.json
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.dll
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\bin\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.pdb
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.AssemblyInfoInputs.cache
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.AssemblyInfo.cs
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.csproj.CoreCompileInputs.cache
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.dll
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\refint\Akvelon_Coding_task_FizzBuzz.dll
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.pdb
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_Coding_task_FizzBuzz.genruntimeconfig.cache
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\ref\Akvelon_Coding_task_FizzBuzz.dll
+D:\Backend\C#\Akvelon_Coding_task_FizzBuzz\Akvelon_Coding_task_FizzBuzz\obj\Debug\net10.0\Akvelon_.14AA30BE.Up2Date

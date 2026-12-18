@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Akvelon_Coding_task_FizzBuzz/1.0.0": {
+        "runtime": {
+          "Akvelon_Coding_task_FizzBuzz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Akvelon_Coding_task_FizzBuzz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

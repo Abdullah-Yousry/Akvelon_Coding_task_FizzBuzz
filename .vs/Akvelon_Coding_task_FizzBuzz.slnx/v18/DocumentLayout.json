@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|d:\\backend\\c#\\akvelon_coding_task_fizzbuzz\\akvelon_coding_task_fizzbuzz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|solutionrelative:akvelon_coding_task_fizzbuzz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|d:\\backend\\c#\\akvelon_coding_task_fizzbuzz\\akvelon_coding_task_fizzbuzz\\fizzbuzzdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|solutionrelative:akvelon_coding_task_fizzbuzz\\fizzbuzzdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|d:\\backend\\c#\\akvelon_coding_task_fizzbuzz\\akvelon_coding_task_fizzbuzz\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3330ACE2-2C64-417C-B3E3-15E300C5BFFD}|Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz.csproj|solutionrelative:akvelon_coding_task_fizzbuzz\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\Result.cs",
+              "RelativeDocumentMoniker": "Akvelon_Coding_task_FizzBuzz\\Result.cs",
+              "ToolTip": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\Result.cs",
+              "RelativeToolTip": "Akvelon_Coding_task_FizzBuzz\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T14:45:22.763Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\Program.cs",
+              "RelativeDocumentMoniker": "Akvelon_Coding_task_FizzBuzz\\Program.cs",
+              "ToolTip": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\Program.cs",
+              "RelativeToolTip": "Akvelon_Coding_task_FizzBuzz\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T14:41:08.131Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FizzBuzzDetector.cs",
+              "DocumentMoniker": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\FizzBuzzDetector.cs",
+              "RelativeDocumentMoniker": "Akvelon_Coding_task_FizzBuzz\\FizzBuzzDetector.cs",
+              "ToolTip": "D:\\Backend\\C#\\Akvelon_Coding_task_FizzBuzz\\Akvelon_Coding_task_FizzBuzz\\FizzBuzzDetector.cs",
+              "RelativeToolTip": "Akvelon_Coding_task_FizzBuzz\\FizzBuzzDetector.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T14:42:00.667Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
